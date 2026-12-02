@@ -1,0 +1,25 @@
+{
+  "name": "agy-offload",
+  "displayName": "agy-offload",
+  "version": "1.0.0",
+  "license": "MIT",
+  "logo": "assets/logo.svg",
+  "description": "Offload heavy reads, multi-file sweeps and large drafts to a cheap OpenAI-compatible model (DeepSeek, SiliconFlow, OpenRouter, Ollama). Returns dense, citation-backed summaries with exact file:line evidence, previews diffs before writing, and tracks estimated frontier tokens saved in a local metadata-only ledger.",
+  "keywords": [
+    "token-savings",
+    "context-offload",
+    "mcp",
+    "deepseek",
+    "openrouter",
+    "ollama",
+    "code-review",
+    "codebase-scan",
+    "drafting",
+    "cost-optimization"
+  ],
+  "suggestedPrompts": [
+    "Offload a scan of this repository: map the main entry points, the request lifecycle and every place errors are swallowed, citing exact file:line evidence.",
+    "Draft unit tests for src/utils/parser.ts (preview the diff first, then apply) using the existing test style as context.",
+    "Show my agy-offload token savings ledger for the last 30 days, broken down by tool and provider."
+  ]
+}
