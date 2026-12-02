@@ -1,0 +1,29 @@
+# Dependencies & caches
+node_modules/
+npm-debug.log*
+.npm/
+
+# Environment & secrets (never commit API keys or local config)
+.env
+.env.*
+*.pem
+*.key
+agy-offload.json
+agy-offload-ledger.jsonl
+
+# Promo videos & large binary exports
+promo_assets/
+promo_output/
+*.mp4
+*.mov
+*.mkv
+*.wav
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.tmp
+.vscode/
+.idea/
