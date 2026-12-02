@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="agyOffloadTitle agyOffloadDesc">
+  <title id="agyOffloadTitle">agy-offload</title>
+  <desc id="agyOffloadDesc">A prism splitting one heavy stream into three light ones, marking token offloading to a cheaper model.</desc>
+
+  <defs>
+    <linearGradient id="agyBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#312e81"/>
+      <stop offset="0.55" stop-color="#4338ca"/>
+      <stop offset="1" stop-color="#06b6d4"/>
+    </linearGradient>
+    <linearGradient id="agyBeam" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#e0e7ff"/>
+      <stop offset="1" stop-color="#ffffff"/>
+    </linearGradient>
+    <linearGradient id="agyRay" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#a5f3fc"/>
+      <stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+    <radialGradient id="agyGlow" cx="0.32" cy="0.26" r="0.85">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- rounded square -->
+  <rect x="0" y="0" width="128" height="128" rx="28" fill="url(#agyBg)"/>
+  <rect x="0" y="0" width="128" height="128" rx="28" fill="url(#agyGlow)"/>
+  <rect x="3.5" y="3.5" width="121" height="121" rx="25" fill="none" stroke="#ffffff" stroke-opacity="0.18" stroke-width="1.5"/>
+
+  <!-- incoming heavy stream -->
+  <path d="M17 64 H45" stroke="url(#agyBeam)" stroke-width="6" stroke-linecap="round" fill="none"/>
+  <path d="M17 64 H45" stroke="#ffffff" stroke-opacity="0.22" stroke-width="12" stroke-linecap="round" fill="none"/>
+
+  <!-- prism -->
+  <path d="M45 33 L45 95 L95 64 Z" fill="#ffffff" fill-opacity="0.14" stroke="#ffffff" stroke-opacity="0.92" stroke-width="3.5" stroke-linejoin="round"/>
+
+  <!-- split output streams -->
+  <path d="M95 64 L116 41" stroke="url(#agyRay)" stroke-width="5" stroke-linecap="round" fill="none"/>
+  <path d="M95 64 L118 64" stroke="url(#agyRay)" stroke-width="5" stroke-linecap="round" fill="none" stroke-opacity="0.9"/>
+  <path d="M95 64 L116 87" stroke="url(#agyRay)" stroke-width="5" stroke-linecap="round" fill="none" stroke-opacity="0.72"/>
+
+  <!-- lightning core -->
+  <path d="M66 49 L55 69 H63 L59 79 L72 58 H64 Z" fill="#ffffff"/>
+
+  <!-- spark accents -->
+  <circle cx="116" cy="41" r="3.2" fill="#a5f3fc"/>
+  <circle cx="118" cy="64" r="3.2" fill="#a5f3fc"/>
+  <circle cx="116" cy="87" r="3.2" fill="#a5f3fc" fill-opacity="0.85"/>
+</svg>
